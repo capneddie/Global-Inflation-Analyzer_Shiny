@@ -1,0 +1,85 @@
+---
+title: "Global Inflation Analyzer"
+subtitle: "Interactive World Bank Inflation Analysis"
+author: "Edwin R. Mutandi"
+date: "2024"
+format: revealjs
+---
+
+## The Problem
+
+**How stable are prices globally, and where is inflation heading?**
+
+- World Bank inflation data covers 200+ countries over decades
+- Raw data is hard to interpret without statistical tools
+- Policymakers and analysts need quick, visual insights
+
+---
+
+## Our Solution
+
+An interactive Shiny app with three core analyses:
+
+**1. Volatility Analysis**
+- Rolling standard deviation of inflation changes
+- Classification: Low / Moderate / High / Extreme
+
+**2. Inflation Forecasting**
+- 3-year predictions via exponential smoothing
+- 95% confidence intervals
+
+**3. Data Exploration**
+- Interactive Plotly charts with trend lines
+- Summary statistics and raw data tables
+
+---
+
+## Live R Code Demo
+
+```{r, echo=TRUE}
+# Compute volatility from recent inflation data
+inflation <- c(1.8, 1.2, 4.7, 8.0, 4.1)
+changes <- diff(inflation)
+volatility <- sd(changes)
+
+changes
+round(volatility, 2)
+---
+
+## Volatility of `{r} round(volatility, 2)`% shows moderate price instability.
+
+## User Experience
+
+**Simple Controls:**
+
+-   Country dropdown (all World Bank nations)
+
+-   Inflation range slider
+
+-   Year range slider
+
+**Instant Outputs:**
+
+-   Interactive charts with zoom/hover/pan
+
+-   Automatic updates on any input change
+
+-   No coding or statistics knowledge needed
+
+## Try It Yourself
+
+**Live Application:**\
+[Shiny App](https://emutandi.shinyapps.io/Global-Inflation-Analyzer_Shiny/)
+
+**Source Code:**\
+[GitHub Repository](https://github.com/capneddie/Global-Inflation-Analyzer_Shiny)
+
+**Key Technologies:**
+
+-   R + Shiny + Plotly
+
+-   World Bank CPI data (FP.CPI.TOTL.ZG)
+
+-   Exponential smoothing forecasts
+
+Built for Coursera Developing Data Products Course
