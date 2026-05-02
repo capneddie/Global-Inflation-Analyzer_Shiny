@@ -1,0 +1,12 @@
+name: Global-Inflation-Analyzer_Shiny
+title: Global-Inflation-Analyzer_Shiny
+username: emutandi
+account: emutandi
+server: shinyapps.io
+hostUrl: https://api.shinyapps.io/v1
+appId: 17277187
+bundleId: 11936947
+url: https://emutandi.shinyapps.io/Global-Inflation-Analyzer_Shiny/
+version: 1
+asMultiple: FALSE
+asStatic: FALSE
