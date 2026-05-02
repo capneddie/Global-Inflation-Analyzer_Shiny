@@ -2,7 +2,7 @@
 title: "Global Inflation Analyzer"
 subtitle: "Interactive World Bank Inflation Analysis"
 author: "Edwin R. Mutandi"
-date: "2024"
+date: "2024-05-02"
 format: revealjs
 ---
 
@@ -10,29 +10,27 @@ format: revealjs
 
 **How stable are prices globally, and where is inflation heading?**
 
-- World Bank inflation data covers 200+ countries over decades
-- Raw data is hard to interpret without statistical tools
-- Policymakers and analysts need quick, visual insights
+-   World Bank inflation data covers 200+ countries over decades
 
----
+-   Raw data is hard to interpret without statistical tools
+
+-   Policymakers and analysts need quick, visual insights
+
+------------------------------------------------------------------------
 
 ## Our Solution
 
 An interactive Shiny app with three core analyses:
 
-**1. Volatility Analysis**
-- Rolling standard deviation of inflation changes
-- Classification: Low / Moderate / High / Extreme
+**1. Volatility Analysis** - Rolling standard deviation of inflation changes - Classification: Low / Moderate / High / Extreme
 
-**2. Inflation Forecasting**
-- 3-year predictions via exponential smoothing
-- 95% confidence intervals
+**2. Inflation Forecasting** - 3-year predictions via exponential smoothing - 95% confidence intervals
 
-**3. Data Exploration**
-- Interactive Plotly charts with trend lines
-- Summary statistics and raw data tables
+**3. Data Exploration** - Interactive Plotly charts with trend lines - Summary statistics and raw data tables
 
----
+**Assumption:** The app and presentation were developed assuming that the current year is 2024 and the inflation rate prediction is for the next 3 years (2025, 2026, 2027)
+
+------------------------------------------------------------------------
 
 ## Live R Code Demo
 
@@ -44,9 +42,9 @@ volatility <- sd(changes)
 
 changes
 round(volatility, 2)
----
+```
 
-## Volatility of `{r} round(volatility, 2)`% shows moderate price instability.
+-   Volatility of **`{r} round(volatility, 2)`%** shows moderate price instability.
 
 ## User Experience
 
@@ -76,10 +74,8 @@ round(volatility, 2)
 
 **Key Technologies:**
 
--   R + Shiny + Plotly
+-   R + Shiny + Quarto Presentation + RPubs + Github
 
 -   World Bank CPI data (FP.CPI.TOTL.ZG)
 
 -   Exponential smoothing forecasts
-
-Built for Coursera Developing Data Products Course
